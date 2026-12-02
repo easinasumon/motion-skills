@@ -2,6 +2,7 @@
 name: tiktok-lower-thirds
 description: This skill should be used when the user asks to "make an animated lower third", "add lower thirds", "create a name tag/name lower third", "build broadcast titles", "animate a title/name/role caption", "do a speaker name overlay", or "template lower thirds across a list of names". Covers enter/exit animation (slide/wipe/mask reveal), in/out timing & dwell, safe-area & broadcast conventions, name-vs-role type hierarchy, brand styling, and rendering one design across many names.
 version: 0.1.0
+disable-model-invocation: true
 ---
 
 # Lower Thirds

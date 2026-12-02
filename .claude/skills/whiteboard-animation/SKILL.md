@@ -2,6 +2,7 @@
 name: whiteboard-animation
 description: This skill should be used when the user asks to "make a whiteboard animation", "draw-on explainer", "VideoScribe style", "hand-drawn explainer video", "animate a sketch being drawn", "do a doodle/scribe video", "show a hand drawing the illustration", or "animate handwriting appearing on a whiteboard". Covers SVG stroke draw-on, a marker hand that follows the path tip, staggered reveal, erase/wipe transitions, and narrated export.
 version: 0.1.0
+disable-model-invocation: true
 ---
 
 # Whiteboard Animation

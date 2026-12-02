@@ -2,6 +2,7 @@
 name: beat-sync-editing
 description: This skill should be used when the user asks to "cut to the beat", "fix the pacing", "edit this sequence", "sync cuts to music/BPM", "add a match cut / J-cut / L-cut", "build a speed ramp", or "plan a shot sequence / edit timeline". Covers editing rhythm, transitions, retiming, and translating an edit plan to an NLE or a code timeline (Remotion/AE frames).
 version: 0.1.0
+disable-model-invocation: true
 ---
 
 # Beat-Sync Editing (Cuts & Rhythm)

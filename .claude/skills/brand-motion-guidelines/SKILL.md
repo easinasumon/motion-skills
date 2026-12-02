@@ -2,6 +2,7 @@
 name: brand-motion-guidelines
 description: This skill should be used when the user asks to "write motion guidelines", "create a brand motion system", "define easing and timing tokens", "document our animation principles", "build a motion language like Slack/IBM/Klarna", "set up entrance/exit/transition rules", or "add a reduced-motion / accessibility section". It outputs a fill-in-ready brand motion guidelines document.
 version: 0.1.0
+disable-model-invocation: true
 ---
 
 # Brand Motion Guidelines

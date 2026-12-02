@@ -2,6 +2,7 @@
 name: creative-brief
 description: This skill should be used when the user asks to "write a creative brief", "build a motion brief", "the client doesn't know what they want", "turn this vague client request into a brief", "what questions should I ask the client", or "make a brief I can get sign-off on". It turns a fuzzy client ask into a structured, sign-off-ready motion design brief and the exact clarifying questions to send back.
 version: 0.1.0
+disable-model-invocation: true
 ---
 
 # Creative Brief

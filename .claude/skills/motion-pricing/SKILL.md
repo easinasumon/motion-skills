@@ -2,6 +2,7 @@
 name: motion-pricing
 description: This skill should be used when the user asks to "quote a motion project", "estimate this animation job", "how much should I charge for this video", "what's my day rate", "build a quote", "price a 30-second explainer", or "is this estimate fair". It explains motion-design pricing models, the day-rate math, the cost drivers, and outputs a line-itemed quote with a worked example.
 version: 0.1.0
+disable-model-invocation: true
 ---
 
 # Motion Pricing

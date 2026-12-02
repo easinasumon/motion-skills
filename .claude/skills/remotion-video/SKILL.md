@@ -2,6 +2,7 @@
 name: remotion-video
 description: This skill should be used when the user asks to "make a video with Remotion", "create a programmatic/data-driven video in React", "render an MP4/GIF from code", "animate with useCurrentFrame/interpolate/spring", "sync video to audio/beats", or "render a templated video per record headlessly". Covers building React compositions and rendering them via CLI or @remotion/renderer.
 version: 0.1.0
+disable-model-invocation: true
 ---
 
 # Remotion (Programmatic Video)
